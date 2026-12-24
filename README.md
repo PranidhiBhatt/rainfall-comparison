@@ -87,3 +87,19 @@ Validation reports are stored under docs/m9/.
 The original 2020 pilot remains preserved separately.
 
 See docs/m9/M9_COMPLETION_REPORT.md for scientific results.
+
+## Research checkpoint: Milestone 10 completed
+
+The following is the latest project status and supersedes
+earlier current-progress statements.
+
+- Master Project Plan: Version 2.0
+- Completed milestones: 10/15 (66.67%)
+- Study period: 2015-2023
+- Same-day temporal Pearson correlation: 0.97636959
+- Temporal adjustment: None
+- Next milestone: M11 - Grid-Level Seasonal Statistical Analysis
+- M11 status: Not started
+
+See docs/m10/M10_COMPLETION_REPORT.md.
+
