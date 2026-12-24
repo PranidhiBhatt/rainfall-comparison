@@ -71,3 +71,19 @@ The document IMD vs IPED.pdf defines the remaining internship requirements.
 - PROGRESS.md
 - BASELINE_AND_READINESS.md
 - Historical validation reports in docs/
+
+## Multi-Year Rainfall Dataset
+
+The M9 pipeline prepares annual common-grid IPED and IMD
+rainfall datasets for 2015-2023.
+
+Run the pipeline using:
+
+    python scripts/prepare_multiyear.py
+
+Generated datasets are stored under data/m9/.
+Validation reports are stored under docs/m9/.
+
+The original 2020 pilot remains preserved separately.
+
+See docs/m9/M9_COMPLETION_REPORT.md for scientific results.

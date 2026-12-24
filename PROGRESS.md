@@ -62,3 +62,18 @@ Begin M9 in a separate development conversation after the
 documentation checkpoint is committed.
 
 Acquire and validate the datasets needed for the full assignment.
+
+## Milestone 9 - Complete
+
+Multi-year rainfall preparation for 2015-2023 is complete.
+
+- 18 source rainfall datasets registered.
+- 3,287 daily records validated.
+- Conservative regridding completed.
+- Common-grid datasets and validity masks generated.
+- Daily conservation validation completed.
+- Historical 2020 pilot preserved.
+
+Completion report: docs/m9/M9_COMPLETION_REPORT.md
+
+Next milestone: M10 - Date Alignment and Temporal Validation.
