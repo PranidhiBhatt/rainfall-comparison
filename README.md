@@ -1,4 +1,4 @@
-﻿# Rainfall Regridding and Comparative Analysis
+# Rainfall Regridding and Comparative Analysis
 
 ## Project Overview
 
@@ -103,3 +103,19 @@ earlier current-progress statements.
 
 See docs/m10/M10_COMPLETION_REPORT.md.
 
+## Milestone 11 - Completed
+
+Grid-level seasonal rainfall analysis for 2015-2023.
+
+- JJAS, OND and annual statistics.
+- 4413 eligible common-grid cells per season.
+- 129 scientific statistical fields.
+- Seven CSV tables and eleven multi-panel figures.
+- All three seasonal saved-output validations passed.
+- M9 and M10 protected analytical inputs preserved.
+
+Completion report: docs/m11/M11_COMPLETION_REPORT.md
+
+Completed milestones: 11/15.
+Overall milestone progress: 73.33 percent.
+Next milestone: M12 - City-Level Analysis and Extreme Events.

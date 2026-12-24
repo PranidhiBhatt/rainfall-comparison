@@ -1,0 +1,4 @@
+season,calendar_days,min_paired_days,ever_valid_cells,eligible_cells,partially_valid_eligible_cells,eligible_area_sr,eligible_area_pct_of_ever_valid,eligible_paired_cell_days
+JJAS,1098,989,4417,4413,0,0.0767368709726425,99.90893383912947,4845474
+OND,828,746,4417,4413,39,0.0767368709726425,99.90893383912947,3653925
+annual,3287,2959,4417,4413,39,0.0767368709726425,99.90893383912947,14505492
