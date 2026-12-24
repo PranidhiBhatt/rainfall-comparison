@@ -1,0 +1,5 @@
+method,mae_rank,rmse_rank,absolute_bias_rank,correlation_rank,kge_rank,sd_ratio_rank,p99_error_rank,csi_rank,average_metric_rank
+conservative,1.0,1.0,4.0,1.0,1.0,4.0,4.0,1.0,2.125
+idw,2.0,2.0,3.0,2.0,2.0,3.0,3.0,2.0,2.375
+bilinear,3.0,3.0,2.0,3.0,3.0,2.0,2.0,3.0,2.625
+nearest,4.0,4.0,1.0,4.0,4.0,1.0,1.0,4.0,2.875

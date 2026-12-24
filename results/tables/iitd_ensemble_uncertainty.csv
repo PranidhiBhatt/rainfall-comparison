@@ -1,0 +1,2 @@
+parameter,valid_observations,mean_ensemble_sd_mm,median_ensemble_sd_mm,minimum_ensemble_sd_mm,maximum_ensemble_sd_mm,p90_ensemble_sd_mm,p95_ensemble_sd_mm,p99_ensemble_sd_mm,metadata_status
+IITD ensemble uncertainty,11038957,4.3100666155075675,1.7259844541549683,0.0,364.7085266113281,11.672406196594238,18.780482864379863,40.22001647949219,Provisional: GeoTransform discrepancy
