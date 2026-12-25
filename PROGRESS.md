@@ -144,3 +144,14 @@ Overall milestone progress: 80%.
 Checkpoint: m12-complete.
 Next milestone: M13 - Interannual Stability and Drift Analysis.
 M13 has not been started.
+
+
+## Milestone 13 — Interannual Stability and Drift Analysis
+
+- M13.1 preparation and methodology approved.
+- M13.2–M13.5 analytical generation complete; yearly national, grid and city statistics, descriptive stability and drift and eleven figures.
+- M13.6 independent saved-output audit passed; OND 2018 denominator anomaly documented, final figure layout corrections prepared.
+- Completion report: docs/m13/M13_COMPLETION_REPORT.md.
+- Target closure: m13-complete after final visual confirmation and commit.
+- Completed milestones upon closure: 13/15 (86.67%).
+- Next: M14 — Quantile Mapping and Independent Test-Period Evaluation. M14 has not been started.

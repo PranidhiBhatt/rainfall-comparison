@@ -143,3 +143,14 @@ Overall milestone progress: 80%.
 Checkpoint: m12-complete.
 Next milestone: M13 - Interannual Stability and Drift Analysis.
 M13 has not been started.
+
+
+## Research checkpoint: Milestone 13 scientific completion
+
+- Master Project Plan v2.0; 2015–2023 fixed complete-period common support: 4,374 cells.
+- National 27, grid 118,098, primary city 432 (405 supported), separate proxy 27 year-season records.
+- Independent saved-output audit passed; 246 historical files preserved before authorized README/PROGRESS updates.
+- OND 2018 extreme local ratio traced to an almost-zero IPED denominator; no observations removed or modified.
+- Eleven scientific figures; see docs/m13/M13_COMPLETION_REPORT.md and M13_FINAL_VALIDATION.md.
+- Milestones: 13/15 (86.67%) upon final visual confirmation and Git closure at m13-complete.
+- Next: M14 — Quantile Mapping and Independent Test-Period Evaluation; not started.
