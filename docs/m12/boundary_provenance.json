@@ -1,0 +1,400 @@
+{
+  "source": "approved mixed-source municipality geometry collection",
+  "source_sha256": "689bddcbeb47b6200a3b7b8bd9cded317939301a97e922fde8c0a31819555a2b",
+  "selection_sha256": "10eb3e5acb77e1794cece3b59d70747fca186e67e1d2391a769a09b65f215e53",
+  "city_sources": {
+    "Mumbai": {
+      "source_dataset": "Swachh Bharat Mission ULB boundaries via Bharatlas",
+      "source_page": "https://bharatlas.com/view/sbm_ulbs",
+      "download_url": "https://data.bharatlas.com/boundaries/sbm-ulbs/SBM_ULBs.geojson",
+      "source_file": "SBM_ULBs.geojson",
+      "source_sha256": "048b360970791736b878665c0afb0af5d91e8f3da6fcc280ecc088249f835146",
+      "boundary_edition": "not independently verified",
+      "license_reported": "Bharatlas reports CC0-1.0; attribute SBM and DataMeet",
+      "original_feature_index": 1118,
+      "ulb_code": "802794",
+      "original_ulb_name": "GREATER MUMBAI",
+      "state_code": "27",
+      "construction": "original municipality polygon unchanged",
+      "bbox": [
+        72.776333,
+        18.8939564,
+        72.9790691,
+        19.2672209
+      ],
+      "geometry_repair": null
+    },
+    "Kochi": {
+      "source_dataset": "OpenCity municipal ward polygons via Bharatlas",
+      "source_page": "https://bharatlas.com/view/wards_kochi",
+      "download_url": "https://data.bharatlas.com/admin/wards-kochi/wards_kochi.geojson",
+      "original_source": "https://data.opencity.in/dataset/kochi-wards-map",
+      "source_file": "kochi_wards.geojson",
+      "source_sha256": "2fe4d77a015b4d786f94a88ba9b18023da0fb1148446b4e6d99c06a172a1d5ec",
+      "boundary_edition": "2024",
+      "license_reported": "Bharatlas reports CC0-1.0; OpenCity reports public domain",
+      "source_feature_count": 74,
+      "construction": "exact union of all valid input ward polygons; no buffer, hull, clipping or snapping",
+      "overlap_fraction_coordinate_area": 1.9017578161140136e-06,
+      "dissolution_algorithm": "standard unary_union",
+      "native_grid_membership_validation": null,
+      "bbox": [
+        76.2370672,
+        9.8930813,
+        76.3399039,
+        10.0502655
+      ]
+    },
+    "Chennai": {
+      "source_dataset": "Swachh Bharat Mission ULB boundaries via Bharatlas",
+      "source_page": "https://bharatlas.com/view/sbm_ulbs",
+      "download_url": "https://data.bharatlas.com/boundaries/sbm-ulbs/SBM_ULBs.geojson",
+      "source_file": "SBM_ULBs.geojson",
+      "source_sha256": "048b360970791736b878665c0afb0af5d91e8f3da6fcc280ecc088249f835146",
+      "boundary_edition": "not independently verified",
+      "license_reported": "Bharatlas reports CC0-1.0; attribute SBM and DataMeet",
+      "original_feature_index": 119,
+      "ulb_code": "803339",
+      "original_ulb_name": "CHENNAI",
+      "state_code": "33",
+      "construction": "original municipality polygon unchanged",
+      "bbox": [
+        80.1340948,
+        12.8520929,
+        80.3314935,
+        13.2350491
+      ],
+      "geometry_repair": null
+    },
+    "Surat": {
+      "source_dataset": "Swachh Bharat Mission ULB boundaries via Bharatlas",
+      "source_page": "https://bharatlas.com/view/sbm_ulbs",
+      "download_url": "https://data.bharatlas.com/boundaries/sbm-ulbs/SBM_ULBs.geojson",
+      "source_file": "SBM_ULBs.geojson",
+      "source_sha256": "048b360970791736b878665c0afb0af5d91e8f3da6fcc280ecc088249f835146",
+      "boundary_edition": "not independently verified",
+      "license_reported": "Bharatlas reports CC0-1.0; attribute SBM and DataMeet",
+      "original_feature_index": 1083,
+      "ulb_code": "802629",
+      "original_ulb_name": "SURAT",
+      "state_code": "24",
+      "construction": "original municipality polygon unchanged",
+      "bbox": [
+        72.6999963,
+        21.0557276,
+        72.9686647,
+        21.3186387
+      ],
+      "geometry_repair": null
+    },
+    "Bhopal": {
+      "source_dataset": "Swachh Bharat Mission ULB boundaries via Bharatlas",
+      "source_page": "https://bharatlas.com/view/sbm_ulbs",
+      "download_url": "https://data.bharatlas.com/boundaries/sbm-ulbs/SBM_ULBs.geojson",
+      "source_file": "SBM_ULBs.geojson",
+      "source_sha256": "048b360970791736b878665c0afb0af5d91e8f3da6fcc280ecc088249f835146",
+      "boundary_edition": "not independently verified",
+      "license_reported": "Bharatlas reports CC0-1.0; attribute SBM and DataMeet",
+      "original_feature_index": 2743,
+      "ulb_code": "802312",
+      "original_ulb_name": "BHOPAL",
+      "state_code": "23",
+      "construction": "original municipality polygon unchanged",
+      "bbox": [
+        77.2604823,
+        23.1109012,
+        77.5354159,
+        23.3393401
+      ],
+      "geometry_repair": null
+    },
+    "Jabalpur": {
+      "source_dataset": "Swachh Bharat Mission ULB boundaries via Bharatlas",
+      "source_page": "https://bharatlas.com/view/sbm_ulbs",
+      "download_url": "https://data.bharatlas.com/boundaries/sbm-ulbs/SBM_ULBs.geojson",
+      "source_file": "SBM_ULBs.geojson",
+      "source_sha256": "048b360970791736b878665c0afb0af5d91e8f3da6fcc280ecc088249f835146",
+      "boundary_edition": "not independently verified",
+      "license_reported": "Bharatlas reports CC0-1.0; attribute SBM and DataMeet",
+      "original_feature_index": 2791,
+      "ulb_code": "802361",
+      "original_ulb_name": "JABALPUR",
+      "state_code": "23",
+      "construction": "approved Jabalpur topology repair using make_valid",
+      "bbox": [
+        79.8170745,
+        23.0761942,
+        80.0848912,
+        23.2636963
+      ],
+      "geometry_repair": {
+        "original_error": "Ring Self-intersection[79.9236071 23.145018]",
+        "operation": "Shapely make_valid; retain polygonal components",
+        "shapely_version": "2.2.0",
+        "original_geometry_type": "Polygon",
+        "make_valid_output_type": "GeometryCollection",
+        "repaired_geometry_type": "Polygon",
+        "polygonal_component_count": 1,
+        "original_coordinate_area_deg2": 0.02176486319214995,
+        "repaired_coordinate_area_deg2": 0.02176486319215013,
+        "area_change_percent": 8.289105238513873e-13,
+        "original_bounds": [
+          79.8170745,
+          23.0761942,
+          80.0848912,
+          23.2636963
+        ],
+        "repaired_bounds": [
+          79.8170745,
+          23.0761942,
+          80.0848912,
+          23.2636963
+        ],
+        "maximum_extent_change_degrees": 0.0,
+        "area_tolerance_percent": 0.1,
+        "extent_tolerance_degrees": 1e-06,
+        "original_geometry_preserved": true,
+        "valid_after_repair": true
+      }
+    },
+    "Ahmedabad": {
+      "source_dataset": "Swachh Bharat Mission ULB boundaries via Bharatlas",
+      "source_page": "https://bharatlas.com/view/sbm_ulbs",
+      "download_url": "https://data.bharatlas.com/boundaries/sbm-ulbs/SBM_ULBs.geojson",
+      "source_file": "SBM_ULBs.geojson",
+      "source_sha256": "048b360970791736b878665c0afb0af5d91e8f3da6fcc280ecc088249f835146",
+      "boundary_edition": "not independently verified",
+      "license_reported": "Bharatlas reports CC0-1.0; attribute SBM and DataMeet",
+      "original_feature_index": 1427,
+      "ulb_code": "802484",
+      "original_ulb_name": "AHMEDABAD",
+      "state_code": "24",
+      "construction": "original municipality polygon unchanged",
+      "bbox": [
+        72.4374012,
+        22.9142357,
+        72.7010515,
+        23.1644995
+      ],
+      "geometry_repair": null
+    },
+    "Rajkot": {
+      "source_dataset": "Swachh Bharat Mission ULB boundaries via Bharatlas",
+      "source_page": "https://bharatlas.com/view/sbm_ulbs",
+      "download_url": "https://data.bharatlas.com/boundaries/sbm-ulbs/SBM_ULBs.geojson",
+      "source_file": "SBM_ULBs.geojson",
+      "source_sha256": "048b360970791736b878665c0afb0af5d91e8f3da6fcc280ecc088249f835146",
+      "boundary_edition": "not independently verified",
+      "license_reported": "Bharatlas reports CC0-1.0; attribute SBM and DataMeet",
+      "original_feature_index": 1396,
+      "ulb_code": "802501",
+      "original_ulb_name": "RAJKOT (M.COP)",
+      "state_code": "24",
+      "construction": "original municipality polygon unchanged",
+      "bbox": [
+        70.7243222,
+        22.2056986,
+        70.8621916,
+        22.3458416
+      ],
+      "geometry_repair": null
+    },
+    "Indore": {
+      "source_dataset": "Swachh Bharat Mission ULB boundaries via Bharatlas",
+      "source_page": "https://bharatlas.com/view/sbm_ulbs",
+      "download_url": "https://data.bharatlas.com/boundaries/sbm-ulbs/SBM_ULBs.geojson",
+      "source_file": "SBM_ULBs.geojson",
+      "source_sha256": "048b360970791736b878665c0afb0af5d91e8f3da6fcc280ecc088249f835146",
+      "boundary_edition": "not independently verified",
+      "license_reported": "Bharatlas reports CC0-1.0; attribute SBM and DataMeet",
+      "original_feature_index": 2718,
+      "ulb_code": "802273",
+      "original_ulb_name": "INDORE (IMC)",
+      "state_code": "23",
+      "construction": "original municipality polygon unchanged",
+      "bbox": [
+        75.7685348,
+        22.6241644,
+        75.9910318,
+        22.8219986
+      ],
+      "geometry_repair": null
+    },
+    "Raipur": {
+      "source_dataset": "Swachh Bharat Mission ULB boundaries via Bharatlas",
+      "source_page": "https://bharatlas.com/view/sbm_ulbs",
+      "download_url": "https://data.bharatlas.com/boundaries/sbm-ulbs/SBM_ULBs.geojson",
+      "source_file": "SBM_ULBs.geojson",
+      "source_sha256": "048b360970791736b878665c0afb0af5d91e8f3da6fcc280ecc088249f835146",
+      "boundary_edition": "not independently verified",
+      "license_reported": "Bharatlas reports CC0-1.0; attribute SBM and DataMeet",
+      "original_feature_index": 753,
+      "ulb_code": "802034",
+      "original_ulb_name": "RAIPUR",
+      "state_code": "22",
+      "construction": "original municipality polygon unchanged",
+      "bbox": [
+        81.542128,
+        21.1767576,
+        81.7347978,
+        21.3060977
+      ],
+      "geometry_repair": null
+    },
+    "Vadodara": {
+      "source_dataset": "Swachh Bharat Mission ULB boundaries via Bharatlas",
+      "source_page": "https://bharatlas.com/view/sbm_ulbs",
+      "download_url": "https://data.bharatlas.com/boundaries/sbm-ulbs/SBM_ULBs.geojson",
+      "source_file": "SBM_ULBs.geojson",
+      "source_sha256": "048b360970791736b878665c0afb0af5d91e8f3da6fcc280ecc088249f835146",
+      "boundary_edition": "not independently verified",
+      "license_reported": "Bharatlas reports CC0-1.0; attribute SBM and DataMeet",
+      "original_feature_index": 1469,
+      "ulb_code": "802596",
+      "original_ulb_name": "VADODARA",
+      "state_code": "24",
+      "construction": "original municipality polygon unchanged",
+      "bbox": [
+        73.0899944,
+        22.2017024,
+        73.2859692,
+        22.3809773
+      ],
+      "geometry_repair": null
+    },
+    "Kanpur": {
+      "source_dataset": "Swachh Bharat Mission ULB boundaries via Bharatlas",
+      "source_page": "https://bharatlas.com/view/sbm_ulbs",
+      "download_url": "https://data.bharatlas.com/boundaries/sbm-ulbs/SBM_ULBs.geojson",
+      "source_file": "SBM_ULBs.geojson",
+      "source_sha256": "048b360970791736b878665c0afb0af5d91e8f3da6fcc280ecc088249f835146",
+      "boundary_edition": "not independently verified",
+      "license_reported": "Bharatlas reports CC0-1.0; attribute SBM and DataMeet",
+      "original_feature_index": 2083,
+      "ulb_code": "801005",
+      "original_ulb_name": "KANPUR (M. CORP)",
+      "state_code": "9",
+      "construction": "original municipality polygon unchanged",
+      "bbox": [
+        80.1969348,
+        26.3287769,
+        80.482604,
+        26.5345701
+      ],
+      "geometry_repair": null
+    },
+    "Nagpur": {
+      "source_dataset": "Swachh Bharat Mission ULB boundaries via Bharatlas",
+      "source_page": "https://bharatlas.com/view/sbm_ulbs",
+      "download_url": "https://data.bharatlas.com/boundaries/sbm-ulbs/SBM_ULBs.geojson",
+      "source_file": "SBM_ULBs.geojson",
+      "source_sha256": "048b360970791736b878665c0afb0af5d91e8f3da6fcc280ecc088249f835146",
+      "boundary_edition": "not independently verified",
+      "license_reported": "Bharatlas reports CC0-1.0; attribute SBM and DataMeet",
+      "original_feature_index": 831,
+      "ulb_code": "802710",
+      "original_ulb_name": "NAGPUR",
+      "state_code": "27",
+      "construction": "original municipality polygon unchanged",
+      "bbox": [
+        78.994764,
+        21.0538564,
+        79.1800207,
+        21.2309594
+      ],
+      "geometry_repair": null
+    },
+    "Nashik": {
+      "source_dataset": "Swachh Bharat Mission ULB boundaries via Bharatlas",
+      "source_page": "https://bharatlas.com/view/sbm_ulbs",
+      "download_url": "https://data.bharatlas.com/boundaries/sbm-ulbs/SBM_ULBs.geojson",
+      "source_file": "SBM_ULBs.geojson",
+      "source_sha256": "048b360970791736b878665c0afb0af5d91e8f3da6fcc280ecc088249f835146",
+      "boundary_edition": "not independently verified",
+      "license_reported": "Bharatlas reports CC0-1.0; attribute SBM and DataMeet",
+      "original_feature_index": 1159,
+      "ulb_code": "802776",
+      "original_ulb_name": "NASHIK MUNICIPAL CORPORATION",
+      "state_code": "27",
+      "construction": "original municipality polygon unchanged",
+      "bbox": [
+        73.6867742,
+        19.9057779,
+        73.9024018,
+        20.0831658
+      ],
+      "geometry_repair": null
+    },
+    "Guwahati": {
+      "source_dataset": "OpenCity municipal ward polygons via Bharatlas",
+      "source_page": "https://bharatlas.com/view/wards_guwahati",
+      "download_url": "https://pub-0429b8e3b5a946e69ea007df844a6f1c.r2.dev/admin/wards-guwahati/wards_guwahati.geojson",
+      "original_source": "https://data.opencity.in/dataset/guwahati-wards-information",
+      "source_file": "guwahati_wards.geojson",
+      "source_sha256": "c7505b5fa78aa6a2ad7fd30de672c9d4066dbe8525648ff27005f00c1b384af1",
+      "boundary_edition": "2022",
+      "license_reported": "OpenCity reports public domain; Bharatlas ward page reported ODbL-1.0 while catalog reported CC0-1.0; clarify before redistribution",
+      "source_feature_count": 60,
+      "construction": "exact union of all valid input ward polygons; no buffer, hull, clipping or snapping",
+      "overlap_fraction_coordinate_area": 2.911533236726882e-10,
+      "dissolution_algorithm": "sequential exact union, ward feature 22 first",
+      "native_grid_membership_validation": {
+        "tested_points": 4,
+        "selected_points": 2,
+        "membership_mismatches": 0
+      },
+      "bbox": [
+        91.6346892175721,
+        26.0842187346273,
+        91.8521441217178,
+        26.2092869633445
+      ]
+    },
+    "Agra": {
+      "source_dataset": "Swachh Bharat Mission ULB boundaries via Bharatlas",
+      "source_page": "https://bharatlas.com/view/sbm_ulbs",
+      "download_url": "https://data.bharatlas.com/boundaries/sbm-ulbs/SBM_ULBs.geojson",
+      "source_file": "SBM_ULBs.geojson",
+      "source_sha256": "048b360970791736b878665c0afb0af5d91e8f3da6fcc280ecc088249f835146",
+      "boundary_edition": "not independently verified",
+      "license_reported": "Bharatlas reports CC0-1.0; attribute SBM and DataMeet",
+      "original_feature_index": 2531,
+      "ulb_code": "800804",
+      "original_ulb_name": "AGRA",
+      "state_code": "9",
+      "construction": "original municipality polygon unchanged",
+      "bbox": [
+        77.9290164,
+        27.1068103,
+        78.1300522,
+        27.2654588
+      ],
+      "geometry_repair": null
+    }
+  },
+  "boundary_reference_year": "varies by city; see city_sources",
+  "kochi_secondary_proxy": {
+    "city": "Kochi",
+    "scope": "secondary_nearby_grid_cell_proxy_not_municipal",
+    "rule": "nearest complete-period M9 target-cell centre by spherical distance to municipality polygon centroid; tie by latitude then longitude index",
+    "centroid_lat": 9.970167525734425,
+    "centroid_lon": 76.28801119668968,
+    "max_distance_km": 50.0,
+    "candidate_count": 9,
+    "complete_candidate_count": 3,
+    "primary_status": "unavailable_no_complete_common_cell",
+    "status": "available",
+    "target_lat": 10.0,
+    "target_lon": 76.5,
+    "target_lat_index": 12,
+    "target_lon_index": 33,
+    "distance_km": 23.450833655965805,
+    "cell_area_km2": 761.0287734282775,
+    "original_mapped_cell": false
+  },
+  "m11_commit": "a419d627559c34e31c0384329607fa6f3bf37226",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "xarray": "2026.9.0"
+}

@@ -14,7 +14,8 @@ rainfall can be adjusted to match IPED characteristics.
 
 - M1-M8: Completed 2020 pilot study.
 - Pre-M9 cleanup: Abbreviated preservation and readiness process.
-- M9-M15: Full internship assignment, pending implementation.
+- M9-M12: Completed multi-year analytical milestones.
+- M13-M15: Pending implementation.
 
 ## Technology Stack
 
@@ -90,8 +91,7 @@ See docs/m9/M9_COMPLETION_REPORT.md for scientific results.
 
 ## Research checkpoint: Milestone 10 completed
 
-The following is the latest project status and supersedes
-earlier current-progress statements.
+Historical project status at the M10 checkpoint.
 
 - Master Project Plan: Version 2.0
 - Completed milestones: 10/15 (66.67%)
@@ -119,3 +119,27 @@ Completion report: docs/m11/M11_COMPLETION_REPORT.md
 Completed milestones: 11/15.
 Overall milestone progress: 73.33 percent.
 Next milestone: M12 - City-Level Analysis and Extreme Events.
+
+## Milestone 12 - Completed
+
+City-level rainfall and extreme-event analysis for 2015-2023.
+
+- 16 municipal footprint definitions validated.
+- 15 supported primary cities.
+- 12 full mapped footprints and three reduced footprints.
+- Kochi primary footprint unavailable; separate exploratory
+  nearby-cell proxy retained.
+- 49,305 paired primary city-day observations.
+- 48 seasonal records, including 45 supported records.
+- Primary top-20 extreme-event mean overlap: 60%.
+- Ten scientific figures generated and reviewed.
+- Saved-output numerical validation passed.
+- Historical analytical inputs and results preserved.
+
+Completion report: docs/m12/M12_COMPLETION_REPORT.md
+
+Completed milestones: 12/15.
+Overall milestone progress: 80%.
+Checkpoint: m12-complete.
+Next milestone: M13 - Interannual Stability and Drift Analysis.
+M13 has not been started.

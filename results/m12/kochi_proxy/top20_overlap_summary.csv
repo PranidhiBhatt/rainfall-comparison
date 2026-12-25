@@ -1,0 +1,2 @@
+city,paired_days,overlap_count,overlap_percent,union_count,matched_mean_iped_mm,matched_mean_imd_mm,matched_mean_difference_mm,iped_rank20_mm,iped_rank20_tie_count,iped_tie_crosses_boundary,imd_rank20_mm,imd_rank20_tie_count,imd_tie_crosses_boundary,scope
+Kochi,3287,10,50.0,30,99.48340225219727,127.6747947692871,28.191392517089845,71.41232299804688,1,False,88.25694274902344,1,False,secondary_nearby_grid_cell_proxy_not_municipal

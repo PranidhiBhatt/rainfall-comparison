@@ -1,0 +1,12 @@
+{
+  "city_equal_weight_mean_pearson": 0.8389984082868802,
+  "city_equal_weight_mean_ratio": 1.133872263112034,
+  "city_equal_weight_mean_frequency_25_relative_change_pct": 144.58217481056138,
+  "city_relative_frequency_defined_count": 15,
+  "preliminary_pearson": 0.8,
+  "preliminary_ratio": 1.18,
+  "preliminary_relative_frequency_25_change_pct": 50,
+  "primary_supported_city_count": 15,
+  "primary_unavailable_city": "Kochi",
+  "caution": "Equal-city means over supported primary cities with finite statistics, including three reduced footprints; Kochi proxy excluded. Preliminary city footprints and aggregation method are unknown; these are not a strict replication or grid-level summaries."
+}

@@ -2,8 +2,9 @@
 
 ## Current Status
 
-Completed development milestones: M1-M11.
-Next development milestone: M12.
+Completed development milestones: M1-M12.
+Overall milestone progress: 80%.
+Next development milestone: M13 (not started).
 
 ## Completed Pilot Work
 
@@ -51,12 +52,12 @@ Do not interpret this record as an exhaustive scientific audit.
 | M9 | Complete |
 | M10 | Complete |
 | M11 | Complete |
-| M12 | Pending |
+| M12 | Complete |
 | M13 | Pending |
 | M14 | Pending |
 | M15 | Pending |
 
-## Next Action
+## Historical Next Action (Pre-M9)
 
 Begin M9 in a separate development conversation after the
 documentation checkpoint is committed.
@@ -119,3 +120,27 @@ Completion report: docs/m11/M11_COMPLETION_REPORT.md
 Completed milestones: 11/15.
 Overall milestone progress: 73.33 percent.
 Next milestone: M12 - City-Level Analysis and Extreme Events.
+
+## Milestone 12 - Completed
+
+City-level rainfall and extreme-event analysis for 2015-2023.
+
+- 16 municipal footprint definitions validated.
+- 15 supported primary cities.
+- 12 full mapped footprints and three reduced footprints.
+- Kochi primary footprint unavailable; separate exploratory
+  nearby-cell proxy retained.
+- 49,305 paired primary city-day observations.
+- 48 seasonal records, including 45 supported records.
+- Primary top-20 extreme-event mean overlap: 60%.
+- Ten scientific figures generated and reviewed.
+- Saved-output numerical validation passed.
+- Historical analytical inputs and results preserved.
+
+Completion report: docs/m12/M12_COMPLETION_REPORT.md
+
+Completed milestones: 12/15.
+Overall milestone progress: 80%.
+Checkpoint: m12-complete.
+Next milestone: M13 - Interannual Stability and Drift Analysis.
+M13 has not been started.

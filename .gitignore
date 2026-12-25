@@ -43,3 +43,8 @@ Thumbs.db
 
 # M11 derived NetCDF maps
 /results/m11/maps/*.nc
+
+# M12 local data and geometry pending redistribution clearance
+/data/m12/
+/results/m12/**/*.geojson
+/results/m12/figures/city_spatial_footprints.png
