@@ -1,0 +1,9 @@
+Historical baseline 286/286 hashes PASS
+Generated result files 66/66 and source/script provenance PASS
+PRIMARY: calibration models, daily correction, metrics, quantiles, diagnostics, summaries PASS; tail days=2
+SEPARATE PROXY: calibration models, daily correction, metrics, quantiles, diagnostics, summaries PASS; tail days=0
+Calibration: 35,072 primary rows, 32,880 paired; 2,192 separate proxy rows. Fitted models: 16
+Independent correction generated and checksummed BEFORE IPED evaluation is read.
+Perturbed held-out IPED (non-numeric sentinel); all model and correction hashes reproduced: PASS
+12/12 saved PNG files decoded: PASS
+M14 INDEPENDENT SAVED-OUTPUT AUDIT PASS. No repository outputs modified. Visual confirmation and Git closure pending.

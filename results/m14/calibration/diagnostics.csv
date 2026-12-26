@@ -1,0 +1,17 @@
+city,scope,model_id,status,paired_days,imd_zero_days,iped_zero_days,imd_positive_days,iped_positive_days,imd_wet_days,iped_wet_days
+Mumbai,primary_municipal_footprint,primary_mumbai_768f932e437bde4e59ab,fitted,2192,1468.0,364.0,724.0,1828.0,571.0,631.0
+Kochi,primary_municipal_footprint,primary_kochi_94f751ba3bccb0d3b530,unavailable_primary_footprint,0,,,,,,
+Chennai,primary_municipal_footprint,primary_chennai_33d33fd56338f8f4d1f4,fitted,2192,1615.0,0.0,577.0,2192.0,353.0,547.0
+Surat,primary_municipal_footprint,primary_surat_6df7b5a8d2211839bf62,fitted,2192,1598.0,573.0,594.0,1619.0,361.0,375.0
+Bhopal,primary_municipal_footprint,primary_bhopal_e8b37a312d787656185c,fitted,2192,1580.0,0.0,612.0,2192.0,369.0,508.0
+Jabalpur,primary_municipal_footprint,primary_jabalpur_7cdc88c1e6cfea85692c,fitted,2192,1482.0,0.0,710.0,2192.0,439.0,673.0
+Ahmedabad,primary_municipal_footprint,primary_ahmedabad_e0187fa067f9bdaf7130,fitted,2192,1710.0,1355.0,482.0,837.0,293.0,221.0
+Rajkot,primary_municipal_footprint,primary_rajkot_736819e9366ee9bb372c,fitted,2192,1790.0,0.0,402.0,2192.0,241.0,275.0
+Indore,primary_municipal_footprint,primary_indore_feb8f8c90f590c56412a,fitted,2192,1608.0,36.0,584.0,2156.0,375.0,362.0
+Raipur,primary_municipal_footprint,primary_raipur_2ce06261c18e2446df81,fitted,2192,1506.0,62.0,686.0,2130.0,375.0,468.0
+Vadodara,primary_municipal_footprint,primary_vadodara_4d47a2d700da42877bf6,fitted,2192,1700.0,0.0,492.0,2192.0,274.0,283.0
+Kanpur,primary_municipal_footprint,primary_kanpur_1a6eb60595aa8545079e,fitted,2192,1612.0,484.0,580.0,1708.0,277.0,228.0
+Nagpur,primary_municipal_footprint,primary_nagpur_e81e021350503e0c0db5,fitted,2192,1458.0,738.0,734.0,1454.0,411.0,575.0
+Nashik,primary_municipal_footprint,primary_nashik_4a33b75034cde858391a,fitted,2192,1567.0,0.0,625.0,2192.0,333.0,533.0
+Guwahati,primary_municipal_footprint,primary_guwahati_dc81822df8662949a167,fitted,2192,877.0,0.0,1315.0,2192.0,758.0,979.0
+Agra,primary_municipal_footprint,primary_agra_640c12f85684421e8670,fitted,2192,1703.0,0.0,489.0,2192.0,273.0,306.0

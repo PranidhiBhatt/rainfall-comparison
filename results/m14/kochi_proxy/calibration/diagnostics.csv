@@ -1,0 +1,2 @@
+city,scope,model_id,status,paired_days,imd_zero_days,iped_zero_days,imd_positive_days,iped_positive_days,imd_wet_days,iped_wet_days
+Kochi,secondary_nearby_grid_cell_proxy_not_municipal,kochi_proxy_a786644e7d9e22854020,fitted,2192,974.0,195.0,1218.0,1997.0,969.0,930.0

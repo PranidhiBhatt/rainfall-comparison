@@ -1,0 +1,87 @@
+{
+  "kochi_proxy": {
+    "model_id": "kochi_proxy_a786644e7d9e22854020",
+    "path": "kochi_proxy/models/kochi_proxy.json",
+    "sha256": "7cbdf0aceb655fed73109a92e946f5af5ff0bc41d0955898c5054c08f256352d"
+  },
+  "primary_agra": {
+    "model_id": "primary_agra_640c12f85684421e8670",
+    "path": "models/primary_agra.json",
+    "sha256": "c773e0cdb8c7486fff77757bd0abbc0409d43416b70e79ab1f1cf13760c78dbd"
+  },
+  "primary_ahmedabad": {
+    "model_id": "primary_ahmedabad_e0187fa067f9bdaf7130",
+    "path": "models/primary_ahmedabad.json",
+    "sha256": "e7971c86b213806ca157720abace97b96b25f58975dd686d1ae21187861287cd"
+  },
+  "primary_bhopal": {
+    "model_id": "primary_bhopal_e8b37a312d787656185c",
+    "path": "models/primary_bhopal.json",
+    "sha256": "52b38c4d8c160e73255fb5cc0f9f483725899f605721abf9f083ba3e8a3edba2"
+  },
+  "primary_chennai": {
+    "model_id": "primary_chennai_33d33fd56338f8f4d1f4",
+    "path": "models/primary_chennai.json",
+    "sha256": "46d8074d964a17e06ccf8351ea6b1ab205684f787a19872115b25db05387ef6e"
+  },
+  "primary_guwahati": {
+    "model_id": "primary_guwahati_dc81822df8662949a167",
+    "path": "models/primary_guwahati.json",
+    "sha256": "77e86c6afabf993335196d22daa4e7bf5e60e277fdd3043a49213d994707816e"
+  },
+  "primary_indore": {
+    "model_id": "primary_indore_feb8f8c90f590c56412a",
+    "path": "models/primary_indore.json",
+    "sha256": "dc881719c81c81a39c09c978d5ebfe7761481afe8a8713528ddd526bf2f39588"
+  },
+  "primary_jabalpur": {
+    "model_id": "primary_jabalpur_7cdc88c1e6cfea85692c",
+    "path": "models/primary_jabalpur.json",
+    "sha256": "a5fad0425fc2a3cf7607225c1f21505150753403b5a823b64a59ba1e4219300f"
+  },
+  "primary_kanpur": {
+    "model_id": "primary_kanpur_1a6eb60595aa8545079e",
+    "path": "models/primary_kanpur.json",
+    "sha256": "21c10ed3b74e3c9e327e92c7b0c7846d802ddc385e7b891718289a13ab6465c6"
+  },
+  "primary_kochi": {
+    "model_id": "primary_kochi_94f751ba3bccb0d3b530",
+    "path": "models/primary_kochi.json",
+    "sha256": "84f14c8b0d30fd25df1b38326bb2b1576e332821dcc99c94c88f2a769492c2e3"
+  },
+  "primary_mumbai": {
+    "model_id": "primary_mumbai_768f932e437bde4e59ab",
+    "path": "models/primary_mumbai.json",
+    "sha256": "7b3f11e5f0d9908c4a3c91ad56b10e31177094868e292c00d339f339203c1d04"
+  },
+  "primary_nagpur": {
+    "model_id": "primary_nagpur_e81e021350503e0c0db5",
+    "path": "models/primary_nagpur.json",
+    "sha256": "15579f37ae89e60cf5ddae149b34e049d1b9cbfcf6871231179c6abb0a3c50d7"
+  },
+  "primary_nashik": {
+    "model_id": "primary_nashik_4a33b75034cde858391a",
+    "path": "models/primary_nashik.json",
+    "sha256": "60b029d94214523861c2e01157b3667e227ed52f2421cbe1a15415aba4920581"
+  },
+  "primary_raipur": {
+    "model_id": "primary_raipur_2ce06261c18e2446df81",
+    "path": "models/primary_raipur.json",
+    "sha256": "58f695cd11c8cf3c5497a273da8c9c8dd487171e79e2cea11600521d88e0d737"
+  },
+  "primary_rajkot": {
+    "model_id": "primary_rajkot_736819e9366ee9bb372c",
+    "path": "models/primary_rajkot.json",
+    "sha256": "fe18266ffceda202d5e1afafb14ffc8426ea902b02db1bff84389f0d3dd23486"
+  },
+  "primary_surat": {
+    "model_id": "primary_surat_6df7b5a8d2211839bf62",
+    "path": "models/primary_surat.json",
+    "sha256": "0879970a2c11bbc7af40c0efaf231df100e224a952c4dfd0f212156323ca44d4"
+  },
+  "primary_vadodara": {
+    "model_id": "primary_vadodara_4d47a2d700da42877bf6",
+    "path": "models/primary_vadodara.json",
+    "sha256": "39424bb09685a4f4b0b95d1b3b03ee83940ed9812fbb760cf173b2c2454e9e63"
+  }
+}

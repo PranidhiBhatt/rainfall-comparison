@@ -1,0 +1,19 @@
+{
+  "candidate_count": 9,
+  "cell_area_km2": 761.0287734282775,
+  "centroid_lat": 9.970167525734425,
+  "centroid_lon": 76.28801119668968,
+  "city": "Kochi",
+  "complete_candidate_count": 3,
+  "distance_km": 23.450833655965805,
+  "max_distance_km": 50.0,
+  "original_mapped_cell": false,
+  "primary_status": "unavailable_no_complete_common_cell",
+  "rule": "nearest complete-period M9 target-cell centre by spherical distance to municipality polygon centroid; tie by latitude then longitude index",
+  "scope": "secondary_nearby_grid_cell_proxy_not_municipal",
+  "status": "available",
+  "target_lat": 10.0,
+  "target_lat_index": 12,
+  "target_lon": 76.5,
+  "target_lon_index": 33
+}

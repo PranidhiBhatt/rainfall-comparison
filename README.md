@@ -154,3 +154,14 @@ M13 has not been started.
 - Eleven scientific figures; see docs/m13/M13_COMPLETION_REPORT.md and M13_FINAL_VALIDATION.md.
 - Milestones: 13/15 (86.67%) upon final visual confirmation and Git closure at m13-complete.
 - Next: M14 — Quantile Mapping and Independent Test-Period Evaluation; not started.
+
+## Milestone 14 — Quantile Mapping and Independent Test-Period Evaluation
+
+- Fit 15 independent primary city mappings on 2015–2020; separate Kochi proxy model.
+- Held-out 2021–2023 evaluation: 16,425 paired primary city-days; Kochi primary unavailable.
+- All twelve mean absolute event-frequency errors and six mean F1 scores improved; some city-level metrics and hit rates deteriorated.
+- Annual MAE 2.6312 to 2.0901 mm; RMSE 6.3722 to 4.3939 mm; F1 at 10/25 mm 0.7094 to 0.7276 and 0.5180 to 0.5575.
+- Independent saved-output and leakage audits passed; 286 historical files protected before authorized documentation updates; 12 figures reviewed.
+- Completion report: docs/m14/M14_COMPLETION_REPORT.md; final validation: docs/m14/M14_FINAL_VALIDATION.md.
+- Completed milestones upon Git closure: 14/15 (93.33%); checkpoint m14-complete.
+- Next: M15 — Real-Time vs Final IMD Comparison and Final Integrated Research Report. Not started.

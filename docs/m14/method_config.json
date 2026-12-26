@@ -1,0 +1,50 @@
+{
+  "agreement_thresholds_mm": [
+    10,
+    25
+  ],
+  "all_day_quantile_probabilities": [
+    0,
+    0.05,
+    0.25,
+    0.5,
+    0.75,
+    0.9,
+    0.95,
+    0.99,
+    1
+  ],
+  "calibration_days": 2192,
+  "calibration_end": "2020-12-31",
+  "calibration_start": "2015-01-01",
+  "evaluation_days": 1095,
+  "evaluation_end": "2023-12-31",
+  "evaluation_seasons": [
+    "JJAS",
+    "OND",
+    "annual"
+  ],
+  "evaluation_start": "2021-01-01",
+  "event_thresholds_mm": [
+    2.5,
+    10,
+    25,
+    65
+  ],
+  "interpolation": "piecewise linear between unique positive source knots plus (0,0)",
+  "lower_tail": "linear from origin to smallest positive source knot",
+  "method": "zero_preserving_empirical_quantile_knots_v1",
+  "min_positive_per_dataset": 20,
+  "minimum_coverage_fraction": 0.9,
+  "minimum_paired_calibration": 2192,
+  "missing": "NaN preserved; no imputation",
+  "models": "one annual model per supported city; proxy separate",
+  "p95_min_wet": 20,
+  "p99_min_wet": 100,
+  "plotting_positions": "(i-0.5)/n; midpoint of tied source ranks",
+  "summary_delta_tolerance": 1e-12,
+  "target_inverse": "linear interpolation on all sorted target values; endpoint clamping in probability space",
+  "upper_tail": "mapped maximum plus original excess (unit slope)",
+  "wet_threshold_mm": 2.5,
+  "zero": "source exact zero remains zero; target zeros included; no stochastic occurrence adjustment"
+}

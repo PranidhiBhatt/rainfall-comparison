@@ -1,0 +1,11 @@
+{
+  "audit_script_sha256": "80e64e35b0c10f7f881d94d82f15c40850d07d52a1cceb829eb7032677d6ff06",
+  "change": "visualization-only: matching symmetric-log axes, identical limits and correctly drawn 1:1 line; explicit upper-tail rule",
+  "final_sha256": "39be0d4b67174b507c6ac2e67db42fee61cbe1f72eb1408410f1a700799f8fac",
+  "finalizer_script_sha256": "46df02ce36dd057dd699bc0b7a9b351534ee6b87099a70a34ac9e043f11c39f1",
+  "numeric_outputs_changed": false,
+  "original_backup": "../rainfall-comparison-m14-visual-review/pre_finalization_backup/results/m14/kochi_proxy/figures/proxy_mapping_and_distributions.png",
+  "original_sha256": "e47ff2147c8a0c94f38acd6301a752d5315719906ff5e5dfde9eb98252a995dd",
+  "other_result_files_preserved": 65,
+  "path": "results/m14/kochi_proxy/figures/proxy_mapping_and_distributions.png"
+}

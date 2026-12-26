@@ -1,0 +1,15 @@
+{
+  "baseline_commit": "eb8d98a62c7712008bfeccbc455b2799c79b4ded",
+  "m11_script_sha256": "31c5929af04729e4af697a3b6dc067b27a4f4be7498b186f91b4f92366f868ec",
+  "matplotlib": "3.11.2",
+  "numpy": "2.4.6",
+  "pandas": "3.1.2",
+  "python": "3.11.9",
+  "scipy": "1.17.1",
+  "script_sha256": "a45128acf2ed2908f0cc9d1b0c7f55d6d167c695541f59f6d2c2c9b53727f60f",
+  "source_sha256": {
+    "results/m12/daily_series/city_daily_rainfall.csv": "117224ec1b5a8f31fa7e84a2442b2b62510a24d27dd5b980800fc1deae6a2098",
+    "results/m12/kochi_proxy/daily_series.csv": "0625305848291f8fd32d6dc7163505b00ce218e58c160d8ca199e70b87297a2f",
+    "results/m12/kochi_proxy/proxy_metadata.json": "d5963b587a73a3e457628c7abe0755b51f90463bad3a810be9aa55ab617de175"
+  }
+}

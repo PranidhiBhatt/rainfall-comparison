@@ -155,3 +155,14 @@ M13 has not been started.
 - Target closure: m13-complete after final visual confirmation and commit.
 - Completed milestones upon closure: 13/15 (86.67%).
 - Next: M14 — Quantile Mapping and Independent Test-Period Evaluation. M14 has not been started.
+
+## Milestone 14 — Quantile Mapping and Independent Test-Period Evaluation
+
+- M14.1 methodology approved and M13 checkpoint verified.
+- M14.2–M14.5 calibration, frozen correction, independent statistics and visualizations complete.
+- M14.6 independent saved-output audit, evaluation-reference perturbation leakage test, all 12 figure reviews and approved visualization-only proxy correction complete.
+- All original M14 numerical outputs and fitted models preserved.
+- Completion report: docs/m14/M14_COMPLETION_REPORT.md.
+- Target closure: m14-complete after commit, annotated tag and remote synchronization.
+- Completed milestones upon closure: 14/15 (93.33%).
+- Next: M15 — Real-Time vs Final IMD Comparison and Final Integrated Research Report. Not started.

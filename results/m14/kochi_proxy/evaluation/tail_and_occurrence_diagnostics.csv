@@ -1,0 +1,4 @@
+city,scope,season,model_id,model_status,primary_status,calendar_days,source_paired_days,comparison_days,exact_zero_preserved,lower_positive_interpolation,within_calibration_range,upper_tail_extrapolation,missing_input,model_unavailable,iped_zero_days,iped_wet_days,original_zero_days,original_wet_days,corrected_zero_days,corrected_wet_days
+Kochi,secondary_nearby_grid_cell_proxy_not_municipal,JJAS,kochi_proxy_a786644e7d9e22854020,fitted,unavailable_no_complete_common_cell,366,366,366,47,2,317,0,0,0,0,270,47,250,47,244
+Kochi,secondary_nearby_grid_cell_proxy_not_municipal,OND,kochi_proxy_a786644e7d9e22854020,fitted,unavailable_no_complete_common_cell,276,276,276,107,2,167,0,0,0,0,142,107,128,107,121
+Kochi,secondary_nearby_grid_cell_proxy_not_municipal,annual,kochi_proxy_a786644e7d9e22854020,fitted,unavailable_no_complete_common_cell,1095,1095,1095,424,7,664,0,0,0,0,559,424,522,424,502
