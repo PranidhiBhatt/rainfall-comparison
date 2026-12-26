@@ -12,10 +12,11 @@ rainfall can be adjusted to match IPED characteristics.
 
 ## Project Status
 
-- M1-M8: Completed 2020 pilot study.
-- Pre-M9 cleanup: Abbreviated preservation and readiness process.
-- M9-M12: Completed multi-year analytical milestones.
-- M13-M15: Pending implementation.
+- M1–M8: Completed historical 2020 pilot.
+- M9–M14: Completed and committed multi-year study.
+- M15: Numerical audit and final report approved; final closure authorized.
+- Final milestone count: 15/15 (100%) upon successful commit, annotated tag and remote verification.
+- No next development milestone. Scientific limitations remain documented.
 
 ## Technology Stack
 
@@ -165,3 +166,20 @@ M13 has not been started.
 - Completion report: docs/m14/M14_COMPLETION_REPORT.md; final validation: docs/m14/M14_FINAL_VALIDATION.md.
 - Completed milestones upon Git closure: 14/15 (93.33%); checkpoint m14-complete.
 - Next: M15 — Real-Time vs Final IMD Comparison and Final Integrated Research Report. Not started.
+
+## Milestone 15 — Final project completion
+
+Historical progress entries above describe their original checkpoint dates. M14 checkpoint verified at a30d3f3e05b19025a7ca03e5c15d4d861bad8498.
+
+- M15.1–M15.5: approved methodology, acquisition, analysis, independent validation and integrated report complete.
+- M15.6: project owner accepts documented limitation and authorizes formal closure.
+- 31 July 2025 paired days, 153,884 paired cell-days, 4,964 fixed complete cells.
+- Independent audit: 383 protected input and 23 result hashes; eight figures decoded.
+- Same frozen M14 models; revision sensitivity is not independent IPED accuracy.
+- Complete report: [Word](reports/Final_Rainfall_Regridding_Research_Report.docx) and [PDF](reports/Final_Rainfall_Regridding_Research_Report.pdf).
+- [M15 completion](docs/m15/M15_COMPLETION_REPORT.md), [validation](docs/m15/M15_FINAL_VALIDATION.md), [assignment matrix](docs/m15/ASSIGNMENT_COMPLETION_MATRIX.md).
+- Target annotated checkpoint: m15-complete. Completion is conditional on confirmed local and remote commit/tag identity.
+
+On 2026-12-26, project owner Pranidhi Bhatt explicitly stated: "I accept documentation limitation and approve this report. So let's complete in single implementation batch". This is approval of the integrated report and administrative closure with the documented limitations; it does not authenticate the first-issued real-time vintage or establish physical accumulation-window equivalence.
+
+First-issued July 2025 provisional vintage and physical accumulation-window equivalence remain unverified. No independent July 2025 IPED observations were available.

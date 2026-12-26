@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "protected_files": 383,
+  "generated_files": 23,
+  "png_decoded": 8,
+  "paired_cell_days": 153884,
+  "fixed_cells": 4964,
+  "absolute_revision_counts_strictly_greater_mm": {
+    "0": 15209,
+    "0.01": 13020,
+    "0.1": 7004,
+    "1": 3866,
+    "10": 541
+  },
+  "max_abs_cell_day_revision_mm": 73.5729923248291,
+  "analysis_script_sha256": "2427164b39b4825ec3945d640591342d8770ccbceed26d5ca2b9b792e8db6c47",
+  "validator_sha256": "5c1a663b98e9a4551b2ad06753240287d0db314585fd8af80fe7144ecdcf7f36"
+}

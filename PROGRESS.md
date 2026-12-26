@@ -2,9 +2,9 @@
 
 ## Current Status
 
-Completed development milestones: M1-M12.
-Overall milestone progress: 80%.
-Next development milestone: M13 (not started).
+Completed M1–M15 scientific deliverables; owner approved final report and documented limitation.
+Final milestone progress: 15/15 (100%) upon verified local and remote Git closure.
+No next development milestone.
 
 ## Completed Pilot Work
 
@@ -53,9 +53,9 @@ Do not interpret this record as an exhaustive scientific audit.
 | M10 | Complete |
 | M11 | Complete |
 | M12 | Complete |
-| M13 | Pending |
-| M14 | Pending |
-| M15 | Pending |
+| M13 | Complete (see final closure record) |
+| M14 | Complete (see final closure record) |
+| M15 | Complete (see final closure record) |
 
 ## Historical Next Action (Pre-M9)
 
@@ -166,3 +166,20 @@ M13 has not been started.
 - Target closure: m14-complete after commit, annotated tag and remote synchronization.
 - Completed milestones upon closure: 14/15 (93.33%).
 - Next: M15 — Real-Time vs Final IMD Comparison and Final Integrated Research Report. Not started.
+
+## Milestone 15 — Final project completion
+
+Historical progress entries above describe their original checkpoint dates. M14 checkpoint verified at a30d3f3e05b19025a7ca03e5c15d4d861bad8498.
+
+- M15.1–M15.5: approved methodology, acquisition, analysis, independent validation and integrated report complete.
+- M15.6: project owner accepts documented limitation and authorizes formal closure.
+- 31 July 2025 paired days, 153,884 paired cell-days, 4,964 fixed complete cells.
+- Independent audit: 383 protected input and 23 result hashes; eight figures decoded.
+- Same frozen M14 models; revision sensitivity is not independent IPED accuracy.
+- Complete report: [Word](reports/Final_Rainfall_Regridding_Research_Report.docx) and [PDF](reports/Final_Rainfall_Regridding_Research_Report.pdf).
+- [M15 completion](docs/m15/M15_COMPLETION_REPORT.md), [validation](docs/m15/M15_FINAL_VALIDATION.md), [assignment matrix](docs/m15/ASSIGNMENT_COMPLETION_MATRIX.md).
+- Target annotated checkpoint: m15-complete. Completion is conditional on confirmed local and remote commit/tag identity.
+
+On 2026-12-26, project owner Pranidhi Bhatt explicitly stated: "I accept documentation limitation and approve this report. So let's complete in single implementation batch". This is approval of the integrated report and administrative closure with the documented limitations; it does not authenticate the first-issued real-time vintage or establish physical accumulation-window equivalence.
+
+First-issued July 2025 provisional vintage and physical accumulation-window equivalence remain unverified. No independent July 2025 IPED observations were available.
